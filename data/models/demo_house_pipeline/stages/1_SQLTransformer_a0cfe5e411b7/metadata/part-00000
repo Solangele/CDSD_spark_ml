@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.SQLTransformer","timestamp":1771334364990,"sparkVersion":"3.5.3","uid":"SQLTransformer_a0cfe5e411b7","paramMap":{"statement":"SELECT *, (bedrooms_imp + bathrooms_imp) AS total_rooms FROM __THIS__"},"defaultParamMap":{}}

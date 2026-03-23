@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.Bucketizer","timestamp":1771334372565,"sparkVersion":"3.5.3","uid":"Bucketizer_85d06de094ee","paramMap":{"outputCol":"age_bucket","splits":[0.0,10.0,30.0,200.0],"inputCol":"age_years"},"defaultParamMap":{"handleInvalid":"error","outputCol":"Bucketizer_85d06de094ee__output"}}

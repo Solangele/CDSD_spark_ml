@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.Bucketizer","timestamp":1771345075887,"sparkVersion":"3.5.3","uid":"Bucketizer_e55c11806d14","paramMap":{"inputCol":"hour_of_day","splits":[0.0,6.0,12.0,18.0,24.0],"outputCol":"time_slot"},"defaultParamMap":{"outputCol":"Bucketizer_e55c11806d14__output","handleInvalid":"error"}}

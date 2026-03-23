@@ -1,0 +1,13 @@
+{
+  "regression": {
+    "time": 7.4673,
+    "mae": 0.0232,
+    "rmse": 0.1089,
+    "r2": 0.9525
+  },
+  "classification": {
+    "time": 0.3007,
+    "accuracy": 0.9161,
+    "f1": 0.916
+  }
+}
